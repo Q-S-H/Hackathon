@@ -1,0 +1,21 @@
+camera rotation: 172 deg
+calibration: 22.3 px per degree; alpha moves the pole along 80 deg
+alpha check, each known pattern left out in turn: rms error 0.016 deg
+22.44.39 FluCam -308 +288 no HAADF     pole (  -2,  -6)  score 0.45  tilt alpha +0.28 +- 0.05  beta +0.04 +- 0.04
+22.51.30 FluCam -185 +288 no HAADF     pole (  +4, +20)  score 0.42  tilt alpha -0.91 +- 0.05  beta -0.03 +- 0.04
+22.53.32 FluCam -077 +288 no haadf     pole (  +8, +44)  score 0.36  tilt alpha -2.00 +- 0.07  beta -0.02 +- 0.04
+23.06.07 FluCam -387 +288              pole (  -4, -24)  score 0.40  tilt alpha +1.09 +- 0.06  beta -0.00 +- 0.04
+23.14.35 FluCam-526 +288               pole (  -9, -55)  score 0.36  tilt alpha +2.50 +- 0.09  beta -0.02 +- 0.04
+23.15.26 FluCam -791 +288 no haadf     pole ( -19,-113)  score 0.37  tilt alpha +5.13 +- 0.16  beta -0.01 +- 0.04
+23.17.45 FluCam -791 +302              pole (  +4,-114)  score 0.38  tilt alpha +5.00 +- 0.16  beta -1.04 +- 0.05
+23.18.35 FluCam -791 329 no haadf      pole ( +23,-121)  score 0.31  tilt alpha +5.17 +- 0.16  beta -1.93 +- 0.07
+23.20.19 FluCam -518 +329 no haadf     pole ( +35, -63)  score 0.38  tilt alpha +2.52 +- 0.09  beta -2.02 +- 0.08
+23.21.37 FluCam -082 +329              pole ( +51, +40)  score 0.35  tilt alpha -2.15 +- 0.08  beta -1.95 +- 0.07
+23.23.08 FluCam 075 +214               pole ( -15, +44)  score 0.38  tilt alpha -1.83 +- 0.07  beta +0.99 +- 0.05
+23.24.20 FluCam +134 +202              pole ( -36, +55)  score 0.35  tilt alpha -2.16 +- 0.08  beta +2.00 +- 0.07
+23.25.00 FluCam -162 +202              pole ( -53, -13)  score 0.33  tilt alpha +0.97 +- 0.05  beta +2.24 +- 0.08
+23.30.01 FluCam -267 +183 no haadf     pole (  -1,  -1)  score 0.47  tilt alpha +0.05 +- 0.04  beta +0.04 +- 0.04
+23.33.54 FluCam UNKNOWN                pole ( +86, +79)  score 0.36  tilt alpha -4.14 +- 0.13  beta -3.20 +- 0.11
+
+blocked UNKNOWN: best match 23.33.54 FluCam UNKNOWN (0.88), next 23.21.37 FluCam -082 +329 (0.53)
+moved by (-1,+0) px -> pole (+85,+79)  tilt alpha -4.13 +- 0.16  beta -3.16 +- 0.14

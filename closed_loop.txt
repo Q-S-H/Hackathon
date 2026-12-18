@@ -1,0 +1,2 @@
+stage moves as commanded       within 0.2 deg: 40 of 40;  final distance median 0.05, largest 0.14 deg;  steps mean 1.9, most 4;  after step 1 median 0.15 deg, within 0.2 deg: 29;  runs with 1, 2, 3, 4 steps: [12, 21, 6, 1]
+beta moves 4.7 times too far   within 0.2 deg: 0 of 40;  final distance median 41.50, largest 151.95 deg;  steps mean 6.0, most 6;  after step 1 median 10.41 deg, within 0.2 deg: 1;  runs with 1, 2, 3, 4 steps: [0, 0, 0, 0]

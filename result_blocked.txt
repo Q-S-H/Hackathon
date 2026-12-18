@@ -1,0 +1,21 @@
+library: 17905 blocked views
+calibration: 21.3 px per degree along 80 deg; alpha check, each left out in turn: rms 0.036 deg
+22.42.59 FluCam -308 +288              pole (  -3.0,  -5.7)  score 0.66, next 0.46  tilt alpha +0.29  beta +0.09
+22.44.39 FluCam -308 +288 no HAADF     pole (  -2.4,  -5.4)  score 0.65, next 0.48  tilt alpha +0.27  beta +0.07
+22.51.30 FluCam -185 +288 no HAADF     pole (  +4.1, +18.9)  score 0.77, next 0.47  tilt alpha -0.91  beta -0.03
+22.53.32 FluCam -077 +288 no haadf     pole (  +8.5, +42.5)  score 0.85, next 0.54  tilt alpha -2.03  beta -0.05
+23.02.05 FluCam -077 +288              pole (  +8.9, +42.7)  score 0.84, next 0.55  tilt alpha -2.04  beta -0.06
+23.06.07 FluCam -387 +288              pole (  -4.6, -22.4)  score 0.77, next 0.54  tilt alpha +1.07  beta +0.03
+23.14.35 FluCam-526 +288               pole (  -9.0, -51.2)  score 0.87, next 0.59  tilt alpha +2.44  beta +0.00
+23.15.26 FluCam -791 +288 no haadf     pole ( -18.2,-107.9)  score 0.86, next 0.59  tilt alpha +5.13  beta -0.04
+23.17.45 FluCam -791 +302              pole (  +4.0,-109.5)  score 0.73, next 0.67  tilt alpha +5.03  beta -1.08
+23.18.35 FluCam -791 329 no haadf      pole ( +23.9,-118.1)  score 0.85, next 0.68  tilt alpha +5.26  beta -2.07
+23.20.19 FluCam -518 +329 no haadf     pole ( +34.9, -60.9)  score 0.87, next 0.48  tilt alpha +2.53  beta -2.11
+23.21.37 FluCam -082 +329              pole ( +50.4, +38.6)  score 0.82, next 0.53  tilt alpha -2.20  beta -2.01
+23.23.08 FluCam 075 +214               pole ( -14.0, +42.2)  score 0.78, next 0.48  tilt alpha -1.84  beta +0.99
+23.24.20 FluCam +134 +202              pole ( -34.9, +53.8)  score 0.84, next 0.55  tilt alpha -2.20  beta +2.05
+23.25.00 FluCam -162 +202              pole ( -50.5, -12.4)  score 0.88, next 0.56  tilt alpha +0.98  beta +2.23
+23.29.09 FluCam -267 +183              pole (  +0.4,  -0.7)  score 0.61, next 0.46  tilt alpha +0.03  beta -0.03
+23.30.01 FluCam -267 +183 no haadf     pole (  -0.2,  -1.1)  score 0.64, next 0.48  tilt alpha +0.05  beta -0.00
+23.32.22 FluCam UNKNOWN                pole ( +86.0, +76.9)  score 0.85, next 0.64  tilt alpha -4.25  beta -3.35
+23.33.54 FluCam UNKNOWN                pole ( +84.8, +76.1)  score 0.86, next 0.68  tilt alpha -4.20  beta -3.30
