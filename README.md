@@ -192,8 +192,6 @@ This is the slowest of the 40 runs, the only one that needed four tilts.
 
 Most of the way is covered by the first tilt. The later ones are small corrections, because the stopping limit of 0.1 deg is only about 2 px.
 
-**When it fails.** It relies on the stage moving as commanded. We also let beta move 4.7 times too far, which is how the stage would have to behave if the file names with beta 3.29 were correct. Then 0 of 40 runs succeeded.
-
 **Limits.** The simulated images show the bands but not the bright diffraction lines of the real ones. Specimen drift and a blocking detector are not included. The test shows that the loop works, not how it would perform on the real microscope.
 
 ## Limitations
